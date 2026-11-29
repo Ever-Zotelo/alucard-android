@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copia en la nube y transferencia entre dispositivos (Android 12+).
+    Mismo criterio que backup_rules.xml; se revisará en la Fase 3.
+-->
+<data-extraction-rules>
+    <cloud-backup />
+    <device-transfer />
+</data-extraction-rules>

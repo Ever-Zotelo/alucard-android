@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Borde de los campos de texto: carmesí con foco, granate claro en reposo. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:alpha="0.4" android:color="@color/ash_300" android:state_enabled="false" />
+    <item android:color="@color/crimson_500" android:state_focused="true" />
+    <item android:color="@color/ember_400" android:state_hovered="true" />
+    <item android:color="@color/rose_500" />
+</selector>

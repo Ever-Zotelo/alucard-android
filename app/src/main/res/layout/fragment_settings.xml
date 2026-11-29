@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Opciones, en dos columnas para aprovechar la pantalla en horizontal:
+    izquierda sonido y vibración; derecha idioma y controles.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/night_900"
+    tools:context=".settings.SettingsFragment">
+
+    <include layout="@layout/include_art_background" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/screen_scrim"
+        android:importantForAccessibility="no" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/settings_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/space_m">
+
+        <ScrollView
+            android:id="@+id/settings_panel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_panel"
+            android:fillViewport="true"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/settings_panel_max_width">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/panel_padding">
+
+                <TextView
+                    android:id="@+id/settings_heading"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:accessibilityHeading="true"
+                    android:text="@string/settings_heading"
+                    android:textAppearance="@style/TextAppearance.Alucard.Headline" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_s"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal">
+
+                    <!-- ===== Columna izquierda ===== -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.Alucard.SectionTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_section_sound" />
+
+                        <!-- Volumen general -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/master_volume_label"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:labelFor="@id/master_volume_slider"
+                                android:text="@string/settings_master_volume"
+                                android:textAppearance="@style/TextAppearance.Alucard.BodySmall" />
+
+                            <TextView
+                                android:id="@+id/master_volume_value"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+                                android:textColor="@color/ember_200"
+                                tools:text="80 %" />
+                        </LinearLayout>
+
+                        <com.google.android.material.slider.Slider
+                            android:id="@+id/master_volume_slider"
+                            style="@style/Widget.Alucard.Slider"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/settings_master_volume"
+                            android:stepSize="1"
+                            android:value="80"
+                            android:valueFrom="0"
+                            android:valueTo="100" />
+
+                        <!-- Música -->
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/music_switch"
+                            style="@style/Widget.Alucard.Switch"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_music" />
+
+                        <!-- Efectos -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_xs"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/effects_volume_label"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:labelFor="@id/effects_volume_slider"
+                                android:text="@string/settings_effects_volume"
+                                android:textAppearance="@style/TextAppearance.Alucard.BodySmall" />
+
+                            <TextView
+                                android:id="@+id/effects_volume_value"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+                                android:textColor="@color/ember_200"
+                                tools:text="100 %" />
+                        </LinearLayout>
+
+                        <com.google.android.material.slider.Slider
+                            android:id="@+id/effects_volume_slider"
+                            style="@style/Widget.Alucard.Slider"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/settings_effects_volume"
+                            android:stepSize="1"
+                            android:value="100"
+                            android:valueFrom="0"
+                            android:valueTo="100" />
+
+                        <TextView
+                            style="@style/Widget.Alucard.SectionTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_s"
+                            android:text="@string/settings_section_vibration" />
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/vibration_switch"
+                            style="@style/Widget.Alucard.Switch"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_vibration" />
+                    </LinearLayout>
+
+                    <!-- Separador vertical -->
+                    <View
+                        android:layout_width="2dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="@dimen/space_m"
+                        android:layout_marginRight="@dimen/space_m"
+                        android:background="@color/wine_600"
+                        android:importantForAccessibility="no" />
+
+                    <!-- ===== Columna derecha ===== -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Widget.Alucard.SectionTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/settings_section_language" />
+
+                        <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/language_group"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/settings_section_language"
+                            app:selectionRequired="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/language_system"
+                                style="@style/Widget.Alucard.ToggleButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/settings_language_system" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/language_spanish"
+                                style="@style/Widget.Alucard.ToggleButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/settings_language_spanish" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/language_english"
+                                style="@style/Widget.Alucard.ToggleButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/settings_language_english" />
+                        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                        <TextView
+                            style="@style/Widget.Alucard.SectionTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_m"
+                            android:text="@string/settings_section_controls" />
+
+                        <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/handedness_group"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/settings_section_controls"
+                            app:selectionRequired="true"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/handedness_right"
+                                style="@style/Widget.Alucard.ToggleButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/settings_controls_right" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/handedness_left"
+                                style="@style/Widget.Alucard.ToggleButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="@string/settings_controls_left" />
+                        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                        <TextView
+                            android:id="@+id/handedness_preview"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_xs"
+                            android:accessibilityLiveRegion="polite"
+                            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+                            android:textColor="@color/ash_300"
+                            tools:text="@string/settings_controls_right_preview" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Botones -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/restore_button"
+                        style="@style/Widget.Alucard.Button.Link"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/settings_restore" />
+
+                    <Space
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/back_button"
+                        style="@style/Widget.Alucard.Button.Stone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minWidth="@dimen/dialog_button_min_width"
+                        android:text="@string/action_back" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

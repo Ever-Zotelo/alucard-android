@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Botón principal: marco de piedra con remaches (9-patch en pixel art por densidad). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enterFadeDuration="60"
+    android:exitFadeDuration="120">
+    <item android:drawable="@drawable/btn_stone_disabled" android:state_enabled="false" />
+    <item android:drawable="@drawable/btn_stone_pressed" android:state_pressed="true" />
+    <item android:drawable="@drawable/btn_stone_focused" android:state_focused="true" />
+    <item android:drawable="@drawable/btn_stone_normal" />
+</selector>

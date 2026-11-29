@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pop-up de Condiciones de servicio y de uso: texto con scroll, casilla obligatoria y botones. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/space_l"
+    android:paddingTop="@dimen/space_l"
+    android:paddingRight="@dimen/space_l"
+    android:paddingBottom="@dimen/space_m">
+
+    <TextView
+        android:id="@+id/terms_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:accessibilityHeading="true"
+        android:text="@string/terms_title"
+        android:textAppearance="@style/TextAppearance.Alucard.Headline" />
+
+    <TextView
+        android:id="@+id/terms_intro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xs"
+        android:text="@string/terms_intro"
+        android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+        android:textColor="@color/ash_300" />
+
+    <!-- Altura fija para que en horizontal se vean siempre la casilla y los botones. -->
+    <ScrollView
+        android:id="@+id/terms_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/terms_text_height"
+        android:layout_marginTop="@dimen/space_s"
+        android:background="@drawable/bg_text_well"
+        android:fadeScrollbars="false"
+        android:padding="@dimen/space_s"
+        android:scrollbarStyle="insideInset">
+
+        <TextView
+            android:id="@+id/terms_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/terms_body"
+            android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+            android:textIsSelectable="false" />
+    </ScrollView>
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/terms_checkbox"
+        style="@style/Widget.Alucard.CheckBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s"
+        android:text="@string/terms_checkbox" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_s"
+        android:gravity="end|center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/decline_button"
+            style="@style/Widget.Alucard.Button.Link"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/space_s"
+            android:text="@string/terms_decline"
+            android:textColor="@color/ash_300" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/accept_button"
+            style="@style/Widget.Alucard.Button.Stone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="@dimen/dialog_button_min_width"
+            android:text="@string/terms_accept" />
+    </LinearLayout>
+
+</LinearLayout>

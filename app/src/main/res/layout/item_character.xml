@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta de personaje: retrato, tipo, nombre, descripción e indicador de selección. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/space_xs"
+    android:background="@drawable/bg_character_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/fg_pressed_square"
+    android:padding="@dimen/space_s">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/character_portrait_height"
+            android:background="@drawable/bg_portrait_well">
+
+            <ImageView
+                android:id="@+id/portrait_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/space_xs"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/portrait_vampire_aristocrat" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/type_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+            android:textColor="@color/crimson_500"
+            tools:text="@string/character_type_vampire" />
+
+        <TextView
+            android:id="@+id/name_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.Alucard.Title"
+            tools:text="@string/character_vampire_aristocrat_name" />
+
+        <TextView
+            android:id="@+id/description_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:lines="3"
+            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+            android:textColor="@color/ash_300"
+            tools:text="@string/character_vampire_aristocrat_desc" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/selected_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:background="@color/crimson_500"
+        android:importantForAccessibility="no"
+        android:paddingLeft="@dimen/space_s"
+        android:paddingTop="2dp"
+        android:paddingRight="@dimen/space_s"
+        android:paddingBottom="2dp"
+        android:text="@string/characters_badge_selected"
+        android:textAppearance="@style/TextAppearance.Alucard.Caption"
+        android:textColor="@color/night_900"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/locked_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:background="@color/plum_700"
+        android:importantForAccessibility="no"
+        android:paddingLeft="@dimen/space_s"
+        android:paddingTop="2dp"
+        android:paddingRight="@dimen/space_s"
+        android:paddingBottom="2dp"
+        android:text="@string/characters_badge_locked"
+        android:textAppearance="@style/TextAppearance.Alucard.Caption"
+        android:visibility="gone" />
+
+</FrameLayout>

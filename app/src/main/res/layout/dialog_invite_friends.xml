@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Diálogo para invitar amigos a la sala. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="@dimen/space_l"
+    android:paddingTop="@dimen/space_l"
+    android:paddingRight="@dimen/space_l"
+    android:paddingBottom="@dimen/space_m">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:accessibilityHeading="true"
+        android:text="@string/invite_title"
+        android:textAppearance="@style/TextAppearance.Alucard.Headline" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/invite_list_height"
+        android:layout_marginTop="@dimen/space_s">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/friends_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="vertical"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_invite_friend" />
+
+        <TextView
+            android:id="@+id/empty_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/invite_empty"
+            android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+            android:textColor="@color/ash_300"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/close_button"
+        style="@style/Widget.Alucard.Button.Stone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="@dimen/space_s"
+        android:minWidth="@dimen/dialog_button_min_width"
+        android:text="@string/action_close" />
+
+</LinearLayout>

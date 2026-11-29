@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Silueta para los iconos temáticos de Android 13+. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M23.55,40.05h2.90v2.90h-2.90zM46.75,40.05h2.90v2.90h-2.90zM58.35,40.05h2.90v2.90h-2.90zM81.55,40.05h2.90v2.90h-2.90zM23.55,42.95h5.80v2.90h-5.80zM46.75,42.95h14.50v2.90h-14.50zM78.65,42.95h5.80v2.90h-5.80zM23.55,45.85h8.70v2.90h-8.70zM46.75,45.85h14.50v2.90h-14.50zM75.75,45.85h8.70v2.90h-8.70zM23.55,48.75h11.60v2.90h-11.60zM43.85,48.75h20.30v2.90h-20.30zM72.85,48.75h11.60v2.90h-11.60zM23.55,51.65h60.90v2.90h-60.90zM26.45,54.55h55.10v2.90h-55.10zM29.35,57.45h49.30v2.90h-49.30zM32.25,60.35h8.70v2.90h-8.70zM43.85,60.35h20.30v2.90h-20.30zM67.05,60.35h8.70v2.90h-8.70zM35.15,63.25h2.90v2.90h-2.90zM46.75,63.25h14.50v2.90h-14.50zM69.95,63.25h2.90v2.90h-2.90zM49.65,66.15h8.70v2.90h-8.70zM52.55,69.05h2.90v2.90h-2.90z" />
+</vector>

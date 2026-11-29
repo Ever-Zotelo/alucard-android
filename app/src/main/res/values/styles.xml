@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Componentes y tipografía de ALUCARD.
+    Títulos: Grenze Gotisch. Resto de textos: Pixelify Sans.
+-->
+<resources>
+
+    <!-- ===== Tipografía ===== -->
+
+    <style name="TextAppearance.Alucard.Display" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/grenze_gotisch_bold</item>
+        <item name="fontFamily">@font/grenze_gotisch_bold</item>
+        <item name="android:textSize">72sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textColor">@color/crimson_500</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.BodySmall" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="TextAppearance.Alucard.LabelSmall" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/pixelify_sans</item>
+        <item name="fontFamily">@font/pixelify_sans</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- ===== Textos ===== -->
+
+    <!-- Estilo por defecto de cualquier TextView de la app. -->
+    <style name="Widget.Alucard.TextView" parent="android:Widget.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Body</item>
+        <item name="android:textColor">@color/bone_100</item>
+    </style>
+
+    <!-- Título ALUCARD con sombra para leerse sobre la ilustración. -->
+    <style name="Widget.Alucard.GameTitle" parent="Widget.Alucard.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Display</item>
+        <item name="android:textColor">@color/crimson_500</item>
+        <item name="android:shadowColor">@color/title_shadow</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">6</item>
+        <item name="android:shadowRadius">14</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">40sp</item>
+        <item name="android:autoSizeMaxTextSize">112sp</item>
+        <item name="android:autoSizeStepGranularity">2sp</item>
+    </style>
+
+    <!-- Texto secundario con sombra suave, para usar sobre la ilustración. -->
+    <style name="Widget.Alucard.TextView.OverArt" parent="Widget.Alucard.TextView">
+        <item name="android:textColor">@color/bone_100</item>
+        <item name="android:shadowColor">@color/title_shadow</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">2</item>
+        <item name="android:shadowRadius">6</item>
+    </style>
+
+    <!-- ===== Botones ===== -->
+
+    <!-- Botón principal de piedra. Úsalo con androidx.appcompat.widget.AppCompatButton. -->
+    <style name="Widget.Alucard.Button.Stone" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_stone</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Label</item>
+        <item name="android:textColor">@color/btn_stone_text</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">@dimen/space_l</item>
+        <item name="android:paddingRight">@dimen/space_l</item>
+        <item name="android:paddingTop">@dimen/space_s</item>
+        <item name="android:paddingBottom">@dimen/space_s</item>
+        <item name="android:shadowColor">@color/night_900</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">2</item>
+        <item name="android:shadowRadius">0.01</item>
+    </style>
+
+    <!-- Botón destacado (Jugar). -->
+    <style name="Widget.Alucard.Button.Stone.Large">
+        <item name="android:minHeight">@dimen/button_large_min_height</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Enlace de texto (recuperar contraseña, crear cuenta). -->
+    <style name="Widget.Alucard.Button.Link" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.LabelSmall</item>
+        <item name="android:textColor">@color/link_text</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">@dimen/link_min_height</item>
+        <item name="android:paddingLeft">@dimen/space_s</item>
+        <item name="android:paddingRight">@dimen/space_s</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="rippleColor">@color/ripple_crimson</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Alucard.Square</item>
+    </style>
+
+    <!-- ===== Campos de texto ===== -->
+
+    <style name="Widget.Alucard.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxBackgroundColor">@color/field_fill</item>
+        <item name="boxStrokeColor">@color/field_stroke</item>
+        <item name="boxStrokeErrorColor">@color/error_300</item>
+        <item name="boxStrokeWidth">@dimen/field_stroke</item>
+        <item name="boxStrokeWidthFocused">@dimen/field_stroke</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Alucard.Square</item>
+        <item name="hintTextColor">@color/crimson_500</item>
+        <item name="android:textColorHint">@color/ash_300</item>
+        <item name="errorTextColor">@color/error_300</item>
+        <item name="endIconTint">@color/ash_300</item>
+        <item name="hintTextAppearance">@style/TextAppearance.Alucard.Caption</item>
+        <item name="errorTextAppearance">@style/TextAppearance.Alucard.Caption</item>
+    </style>
+
+    <!-- ===== Indicadores de progreso ===== -->
+
+    <style name="Widget.Alucard.LinearProgress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="indicatorColor">@color/crimson_500</item>
+        <item name="trackColor">@color/plum_700</item>
+        <item name="trackThickness">@dimen/progress_track</item>
+        <item name="trackCornerRadius">0dp</item>
+    </style>
+
+    <style name="Widget.Alucard.CircularProgress" parent="Widget.Material3.CircularProgressIndicator.ExtraSmall">
+        <item name="indicatorColor">@color/ember_200</item>
+        <item name="indicatorSize">@dimen/progress_small</item>
+    </style>
+
+    <!-- ===== Opciones ===== -->
+
+    <!-- Título de sección dentro de un panel (Sonido, Idioma…). -->
+    <style name="Widget.Alucard.SectionTitle" parent="Widget.Alucard.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Label</item>
+        <item name="android:textColor">@color/crimson_500</item>
+        <item name="android:layout_marginBottom">@dimen/space_xs</item>
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+
+    <style name="Widget.Alucard.Slider" parent="Widget.Material3.Slider">
+        <item name="thumbColor">@color/crimson_500</item>
+        <item name="trackColorActive">@color/crimson_500</item>
+        <item name="trackColorInactive">@color/plum_700</item>
+        <item name="haloColor">@color/ripple_crimson</item>
+        <item name="tickVisible">false</item>
+        <item name="labelBehavior">gone</item>
+    </style>
+
+    <style name="Widget.Alucard.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.BodySmall</item>
+        <item name="android:textColor">@color/bone_100</item>
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+        <item name="trackDecorationTint">@color/switch_track_decoration</item>
+    </style>
+
+    <!-- Botones de un grupo de opciones excluyentes (idioma, mano). -->
+    <style name="Widget.Alucard.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.LabelSmall</item>
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">@dimen/link_min_height</item>
+        <item name="android:paddingLeft">@dimen/space_xs</item>
+        <item name="android:paddingRight">@dimen/space_xs</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/toggle_background</item>
+        <item name="strokeColor">@color/toggle_stroke</item>
+        <item name="strokeWidth">@dimen/field_stroke</item>
+        <item name="rippleColor">@color/ripple_crimson</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Alucard.Square</item>
+    </style>
+
+    <style name="Widget.Alucard.CheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.BodySmall</item>
+        <item name="android:textColor">@color/bone_100</item>
+        <item name="buttonTint">@color/checkbox_tint</item>
+    </style>
+
+    <!-- Pestañas (amigos). -->
+    <style name="Widget.Alucard.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="tabIndicatorColor">@color/crimson_500</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabIndicatorFullWidth">true</item>
+        <item name="tabTextColor">@color/ash_300</item>
+        <item name="tabSelectedTextColor">@color/bone_100</item>
+        <item name="tabRippleColor">@color/ripple_crimson</item>
+        <item name="tabTextAppearance">@style/TextAppearance.Alucard.LabelSmall</item>
+        <item name="tabMode">fixed</item>
+        <item name="tabGravity">fill</item>
+    </style>
+
+    <!-- ===== Perfil ===== -->
+
+    <style name="Widget.Alucard.StatBox" parent="">
+        <item name="android:background">@drawable/bg_text_well</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">@dimen/space_s</item>
+    </style>
+
+    <style name="Widget.Alucard.StatValue" parent="Widget.Alucard.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Headline</item>
+        <item name="android:textColor">@color/ember_200</item>
+    </style>
+
+    <style name="Widget.Alucard.StatLabel" parent="Widget.Alucard.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Caption</item>
+        <item name="android:textColor">@color/ash_300</item>
+    </style>
+
+    <!-- ===== Avisos inferiores ===== -->
+
+    <style name="Widget.Alucard.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/plum_700</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Alucard.Square</item>
+    </style>
+
+    <style name="Widget.Alucard.Snackbar.Text" parent="Widget.Material3.Snackbar.TextView">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.BodySmall</item>
+        <item name="android:textColor">@color/bone_100</item>
+    </style>
+
+    <!-- ===== Diálogos ===== -->
+
+    <style name="ThemeOverlay.Alucard.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">@color/night_800</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.Alucard.Square</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/MaterialAlertDialog.Alucard.Title</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/MaterialAlertDialog.Alucard.Body</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Alucard.Button.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Alucard.Button.Dialog.Quiet</item>
+    </style>
+
+    <style name="MaterialAlertDialog.Alucard.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Headline</item>
+        <item name="android:textColor">@color/bone_100</item>
+    </style>
+
+    <style name="MaterialAlertDialog.Alucard.Body" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.BodySmall</item>
+        <item name="android:textColor">@color/ash_300</item>
+    </style>
+
+    <style name="Widget.Alucard.Button.Dialog" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textAppearance">@style/TextAppearance.Alucard.Label</item>
+        <item name="android:textColor">@color/link_text</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/ripple_crimson</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Alucard.Square</item>
+    </style>
+
+    <style name="Widget.Alucard.Button.Dialog.Quiet">
+        <item name="android:textColor">@color/ash_300</item>
+    </style>
+
+    <!-- ===== Formas ===== -->
+
+    <!-- Esquinas rectas para encajar con el pixel art. -->
+    <style name="ShapeAppearance.Alucard.Square" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+
+</resources>

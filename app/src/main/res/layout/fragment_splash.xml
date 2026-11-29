@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla de carga: ilustración oscurecida, brasas, título y barra de progreso. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/night_900"
+    tools:context=".auth.splash.SplashFragment">
+
+    <ImageView
+        android:id="@+id/splash_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_login" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/screen_scrim"
+        android:importantForAccessibility="no" />
+
+    <com.alucard.game.core.ui.effects.EmberParticlesView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:id="@+id/splash_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/space_l">
+
+        <TextView
+            android:id="@+id/splash_title"
+            style="@style/Widget.Alucard.GameTitle"
+            android:layout_width="match_parent"
+            android:layout_height="112dp"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:id="@+id/splash_tagline"
+            style="@style/Widget.Alucard.TextView.OverArt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:text="@string/splash_tagline"
+            android:textAppearance="@style/TextAppearance.Alucard.Title"
+            android:textColor="@color/ash_300" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/splash_progress"
+            android:layout_width="@dimen/splash_progress_width"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xl"
+            android:contentDescription="@string/cd_loading"
+            android:indeterminate="true" />
+
+        <TextView
+            android:id="@+id/splash_loading"
+            style="@style/Widget.Alucard.TextView.OverArt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_s"
+            android:text="@string/splash_loading"
+            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+            android:textColor="@color/ash_300" />
+    </LinearLayout>
+
+</FrameLayout>

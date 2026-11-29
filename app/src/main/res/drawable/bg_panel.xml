@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Panel translúcido de los formularios: contorno negro, marco granate,
+    filete carmesí superior y cuatro remaches en las esquinas.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Contorno exterior -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="2dp"
+                android:color="@color/night_900" />
+        </shape>
+    </item>
+    <!-- Cuerpo translúcido con marco -->
+    <item
+        android:bottom="2dp"
+        android:left="2dp"
+        android:right="2dp"
+        android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/panel_scrim" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/wine_600" />
+        </shape>
+    </item>
+    <!-- Filete carmesí bajo el borde superior -->
+    <item
+        android:height="2dp"
+        android:gravity="top|fill_horizontal"
+        android:left="16dp"
+        android:right="16dp"
+        android:top="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/crimson_500" />
+        </shape>
+    </item>
+    <!-- Remaches -->
+    <item
+        android:width="4dp"
+        android:height="4dp"
+        android:gravity="top|left"
+        android:left="6dp"
+        android:top="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ash_300" />
+        </shape>
+    </item>
+    <item
+        android:width="4dp"
+        android:height="4dp"
+        android:gravity="top|right"
+        android:right="6dp"
+        android:top="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ash_300" />
+        </shape>
+    </item>
+    <item
+        android:width="4dp"
+        android:height="4dp"
+        android:bottom="6dp"
+        android:gravity="bottom|left"
+        android:left="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ash_300" />
+        </shape>
+    </item>
+    <item
+        android:width="4dp"
+        android:height="4dp"
+        android:bottom="6dp"
+        android:gravity="bottom|right"
+        android:right="6dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ash_300" />
+        </shape>
+    </item>
+</layer-list>

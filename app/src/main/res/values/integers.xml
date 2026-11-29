@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Duración del fundido entre pantallas, en milisegundos. -->
+    <integer name="screen_transition_ms">250</integer>
+
+    <!-- Debe coincidir con CredentialValidator.MAX_PLAYER_NAME_LENGTH. -->
+    <integer name="player_name_max_length">16</integer>
+
+    <!-- Jugadores mínimos para empezar una partida (src/debug lo baja a 2 para pruebas). -->
+    <integer name="room_min_players">4</integer>
+    <!-- Capacidad máxima de una sala; debe coincidir con RoomRules.MAX_PLAYERS. -->
+    <integer name="room_max_players">10</integer>
+
+    <!-- Columnas de la cuadrícula de personajes y de jugadores de la sala. -->
+    <integer name="character_grid_columns">4</integer>
+    <integer name="room_player_columns">3</integer>
+</resources>

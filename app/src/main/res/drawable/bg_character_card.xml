@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo de tarjeta: borde carmesí grueso cuando está seleccionada. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/blood_800" />
+            <stroke android:width="3dp" android:color="@color/crimson_500" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/field_fill" />
+            <stroke android:width="2dp" android:color="@color/wine_600" />
+        </shape>
+    </item>
+</selector>

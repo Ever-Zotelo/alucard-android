@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos en español (idioma por defecto). Cada texto debe existir también en values-en. -->
+<resources>
+    <string name="app_name" translatable="false">ALUCARD</string>
+
+    <!-- Pantalla de carga -->
+    <string name="splash_tagline">Cazadores y vampiros</string>
+    <string name="splash_loading">Despertando al castillo…</string>
+
+    <!-- Inicio de sesión -->
+    <string name="login_tagline">Ha salido la luna de sangre. ¿Quién es el vampiro?</string>
+    <string name="login_heading">Iniciar sesión</string>
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_forgot_password">¿Has olvidado tu contraseña?</string>
+    <string name="login_sign_in">Entrar</string>
+    <string name="login_signing_in">Entrando…</string>
+    <string name="login_no_account">¿No tienes cuenta?</string>
+    <string name="login_create_account">Crear cuenta</string>
+
+    <!-- Registro -->
+    <string name="register_heading">Crear cuenta</string>
+    <string name="register_tagline">Únete a la cacería… o a la estirpe.</string>
+    <string name="register_name_hint">Nombre de jugador</string>
+    <string name="register_name_helper">Lo verán los demás jugadores.</string>
+    <string name="register_password_helper">Mínimo 8 caracteres.</string>
+    <string name="register_confirm_hint">Repite la contraseña</string>
+    <string name="register_submit">Crear cuenta</string>
+    <string name="register_submitting">Creando cuenta…</string>
+    <string name="register_have_account">¿Ya tienes cuenta?</string>
+    <string name="register_go_to_login">Inicia sesión</string>
+
+    <!-- Código de recuperación -->
+    <string name="recovery_title">Tu código de recuperación</string>
+    <string name="recovery_body">Las cuentas se guardan solo en este dispositivo, así que no podemos enviarte un correo si olvidas la contraseña. Con este código podrás cambiarla. Apúntalo y guárdalo en un lugar seguro: no volverá a mostrarse.</string>
+    <string name="recovery_checkbox">He guardado mi código de recuperación</string>
+    <string name="recovery_continue">Continuar</string>
+    <string name="recovery_clip_label">Código de recuperación de ALUCARD</string>
+    <string name="recovery_copied">Código copiado</string>
+
+    <!-- Recuperar contraseña -->
+    <string name="reset_heading">Recuperar contraseña</string>
+    <string name="reset_tagline">Hasta los cazadores olvidan cosas.</string>
+    <string name="reset_body">Escribe tu correo y el código de recuperación que se te mostró al crear la cuenta.</string>
+    <string name="reset_code_hint">Código de recuperación</string>
+    <string name="reset_code_placeholder" translatable="false">XXXX-XXXX-XXXX</string>
+    <string name="reset_new_password_hint">Contraseña nueva</string>
+    <string name="reset_submit">Cambiar contraseña</string>
+    <string name="reset_submitting">Cambiando…</string>
+    <string name="reset_done_title">Contraseña cambiada</string>
+    <string name="reset_done_body">Ya puedes entrar con tu contraseña nueva. Tu código de recuperación sigue siendo el mismo.</string>
+    <string name="reset_back_to_login">Volver al inicio de sesión</string>
+
+    <!-- Condiciones de servicio -->
+    <string name="terms_title">Condiciones de servicio y de uso</string>
+    <string name="terms_intro">Para jugar a ALUCARD tienes que leer y aceptar estas condiciones.</string>
+    <string name="terms_checkbox">He leído y acepto las Condiciones de servicio y de uso</string>
+    <string name="terms_accept">Aceptar</string>
+    <string name="terms_decline">Rechazar</string>
+    <!-- TEXTO PROVISIONAL: revísalo antes de publicar la app. Si lo cambias, sube Terms.CURRENT_VERSION. -->
+    <string name="terms_body">1. Qué es ALUCARD\nALUCARD es un juego de deducción social de fantasía oscura. Para jugar necesitas una cuenta creada en esta app.\n\n2. Tu cuenta\nEres responsable de mantener en secreto tu contraseña y tu código de recuperación. No compartas tu cuenta con otras personas. Tu nombre de jugador y tu Player ID serán visibles para otros jugadores.\n\n3. Normas de convivencia\nNo uses nombres ofensivos, discriminatorios o que suplanten a otras personas. Trata con respeto al resto de jugadores. No intentes hacer trampas, manipular partidas ni alterar el funcionamiento del juego.\n\n4. Tus datos\nTu cuenta (correo, nombre de jugador, Player ID, personaje y estadísticas) se guarda en este dispositivo. La contraseña y el código de recuperación se guardan cifrados y nadie puede leerlos. No vendemos ni compartimos tus datos.\n\n5. Cambios en el juego y en estas condiciones\nEl juego puede cambiar o interrumpirse. Si estas condiciones cambian, te pediremos que vuelvas a aceptarlas.\n\n6. Aceptación\nAl marcar la casilla y pulsar «Aceptar» confirmas que has leído y aceptas estas condiciones. Si no las aceptas, no podrás jugar.</string>
+
+    <!-- Menú principal -->
+    <string name="home_play">Jugar</string>
+    <string name="home_options">Opciones</string>
+    <string name="home_sign_out">Cerrar sesión</string>
+    <string name="home_sign_out_title">¿Cerrar sesión?</string>
+    <string name="home_sign_out_message">Tendrás que volver a entrar con tu correo y tu contraseña.</string>
+    <string name="home_sign_out_confirm">Cerrar sesión</string>
+
+    <!-- Perfil -->
+    <string name="profile_player_id">Player ID</string>
+    <string name="profile_player_id_copied">Player ID copiado</string>
+    <string name="profile_member_since">Miembro desde el %1$s</string>
+    <string name="profile_games_played">Partidas jugadas</string>
+    <string name="profile_games_won">Partidas ganadas</string>
+    <string name="profile_win_rate">Victorias</string>
+    <string name="profile_win_rate_value">%1$d %%</string>
+    <string name="profile_no_games">—</string>
+    <string name="profile_character">Personaje:</string>
+    <string name="profile_no_character">Sin elegir: elígelo en Jugar → Personaje</string>
+
+    <!-- Opciones -->
+    <string name="settings_heading">Opciones</string>
+    <string name="settings_section_sound">Sonido</string>
+    <string name="settings_master_volume">Volumen general</string>
+    <string name="settings_music">Música de fondo</string>
+    <string name="settings_effects_volume">Efectos de sonido</string>
+    <string name="settings_percent">%1$d %%</string>
+    <string name="settings_section_vibration">Vibración</string>
+    <string name="settings_vibration">Vibrar al pulsar</string>
+    <string name="settings_section_language">Idioma</string>
+    <string name="settings_language_system">Sistema</string>
+    <string name="settings_language_spanish" translatable="false">Español</string>
+    <string name="settings_language_english" translatable="false">English</string>
+    <string name="settings_section_controls">Controles</string>
+    <string name="settings_controls_right">Diestro</string>
+    <string name="settings_controls_left">Zurdo</string>
+    <string name="settings_controls_right_preview">Joystick a la izquierda · acciones a la derecha</string>
+    <string name="settings_controls_left_preview">Acciones a la izquierda · joystick a la derecha</string>
+    <string name="settings_restore">Restaurar ajustes</string>
+    <string name="settings_restore_title">¿Restaurar los ajustes?</string>
+    <string name="settings_restore_message">Volumen, música, vibración, idioma y controles volverán a sus valores iniciales.</string>
+    <string name="settings_restore_confirm">Restaurar</string>
+    <string name="settings_restored">Ajustes restaurados</string>
+
+    <!-- Comunes -->
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_copy">Copiar</string>
+
+    <!-- Errores de formulario -->
+    <string name="error_email_empty">Escribe tu correo electrónico.</string>
+    <string name="error_email_invalid">Ese correo no parece válido.</string>
+    <string name="error_password_empty">Escribe tu contraseña.</string>
+    <string name="error_password_too_short">La contraseña debe tener al menos %1$d caracteres.</string>
+    <string name="error_password_too_long">La contraseña no puede superar los %1$d caracteres.</string>
+    <string name="error_confirm_empty">Repite tu contraseña.</string>
+    <string name="error_confirm_mismatch">Las contraseñas no coinciden.</string>
+    <string name="error_code_empty">Escribe tu código de recuperación.</string>
+    <string name="error_code_invalid">El código tiene 12 letras y números, como KQ7M-3XTP-H9WD.</string>
+    <string name="error_name_empty">Elige un nombre de jugador.</string>
+    <string name="error_name_too_short">El nombre debe tener al menos %1$d caracteres.</string>
+    <string name="error_name_too_long">El nombre no puede superar los %1$d caracteres.</string>
+    <string name="error_name_invalid_chars">Usa solo letras, números, espacios, guiones o guiones bajos.</string>
+
+    <!-- Errores de cuenta -->
+    <string name="error_auth_invalid_credentials">Correo o contraseña incorrectos.</string>
+    <string name="error_auth_invalid_recovery">El correo o el código de recuperación no son correctos.</string>
+    <string name="error_auth_email_in_use">Ya existe una cuenta con ese correo en este dispositivo.</string>
+    <string name="error_auth_too_many_attempts">Demasiados intentos fallidos. Espera %1$d segundos y vuelve a probar.</string>
+    <string name="error_terms_not_accepted">Para jugar tienes que aceptar las Condiciones de servicio y de uso.</string>
+    <string name="error_unknown">Algo ha fallado. Inténtalo de nuevo.</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_loading">Cargando</string>
+    <string name="cd_open_profile">Abrir perfil</string>
+    <string name="cd_avatar">Avatar del jugador</string>
+    <!-- ===== Fase 4 ===== -->
+    <string name="action_close">Cerrar</string>
+
+    <!-- Menú de juego -->
+    <string name="game_menu_title">Jugar</string>
+    <string name="game_menu_resume_room">Volver a mi sala</string>
+    <string name="game_menu_search">Buscar partida</string>
+    <string name="game_menu_create">Crear partida</string>
+    <string name="game_menu_friends">Agregar amigos</string>
+    <string name="game_menu_characters">Personaje</string>
+    <plurals name="game_menu_invites">
+        <item quantity="one">Tienes %1$d invitación a una partida</item>
+        <item quantity="other">Tienes %1$d invitaciones a partidas</item>
+    </plurals>
+
+    <!-- Personajes -->
+    <string name="characters_heading">Seleccionar personaje</string>
+    <string name="characters_role_note">La apariencia no decide tu rol: cualquiera puede ser el vampiro.</string>
+    <string name="characters_badge_selected">✓ Elegido</string>
+    <string name="characters_badge_locked">Bloqueado</string>
+    <string name="characters_state_selected">elegido</string>
+    <string name="characters_state_available">disponible</string>
+    <string name="characters_state_locked">bloqueado</string>
+    <string name="characters_selected_message">Has elegido a %1$s.</string>
+    <string name="cd_character_card">%1$s, %2$s, %3$s</string>
+    <string name="character_type_vampire">Estilo vampiro</string>
+    <string name="character_type_hunter">Estilo cazador</string>
+    <string name="character_type_human">Estilo humano</string>
+    <string name="character_vampire_aristocrat_name">Conde Valerian</string>
+    <string name="character_vampire_aristocrat_desc">Aristócrata de ojos rojos y capa de cuello alto. Sonríe demasiado en las cenas.</string>
+    <string name="character_vampire_gothic_name">Lady Morwen</string>
+    <string name="character_vampire_gothic_desc">Vampira gótica de encaje y terciopelo. Nadie recuerda haberla visto llegar.</string>
+    <string name="character_vampire_warrior_name">Thorne el Pálido</string>
+    <string name="character_vampire_warrior_desc">Guerrero de armadura oscura que lleva siglos en guerra con la luz del día.</string>
+    <string name="character_hunter_coat_name">Elias Crane</string>
+    <string name="character_hunter_coat_desc">Cazador de abrigo largo, ballesta a la espalda y estacas de plata.</string>
+    <string name="character_hunter_tactical_name">Sable Ward</string>
+    <string name="character_hunter_tactical_desc">Cazadora táctica con capucha y lentes que ven en la oscuridad.</string>
+    <string name="character_hunter_veteran_name">Viejo Grigor</string>
+    <string name="character_hunter_veteran_desc">Veterano de mil cacerías. Cada cicatriz tiene un nombre.</string>
+    <string name="character_human_explorer_name">Tomás Ferro</string>
+    <string name="character_human_explorer_desc">Explorador que buscaba ruinas y encontró algo peor.</string>
+    <string name="character_human_investigator_name">Dra. Iris Vale</string>
+    <string name="character_human_investigator_desc">Investigadora de lo sobrenatural. Lo anota todo, por si acaso.</string>
+
+    <!-- Amigos -->
+    <string name="friends_heading">Amigos</string>
+    <string name="friends_your_id">Tu Player ID</string>
+    <string name="friends_add_heading">Agregar amigo</string>
+    <string name="friends_player_id_hint">Player ID de tu amigo</string>
+    <string name="friends_player_id_placeholder" translatable="false">ALU-XXXXXX</string>
+    <string name="friends_send_request">Enviar solicitud</string>
+    <string name="friends_tab_friends">Amigos (%1$d)</string>
+    <string name="friends_tab_incoming">Recibidas (%1$d)</string>
+    <string name="friends_tab_outgoing">Enviadas (%1$d)</string>
+    <string name="friends_empty_friends">Aún no tienes amigos. Pide su Player ID y envíales una solicitud.</string>
+    <string name="friends_empty_incoming">No tienes solicitudes pendientes.</string>
+    <string name="friends_empty_outgoing">No has enviado solicitudes.</string>
+    <string name="friends_last_seen">Última conexión: %1$s</string>
+    <string name="friends_never_seen">Aún no se ha conectado</string>
+    <string name="friends_incoming_status">Quiere ser tu amigo</string>
+    <string name="friends_outgoing_status">Esperando respuesta</string>
+    <string name="friends_accept">Aceptar</string>
+    <string name="friends_decline">Rechazar</string>
+    <string name="friends_cancel_request">Cancelar</string>
+    <string name="friends_remove">Eliminar</string>
+    <string name="friends_remove_title">¿Eliminar a %1$s?</string>
+    <string name="friends_remove_message">Dejaréis de ser amigos. Podréis volver a enviaros solicitudes.</string>
+    <string name="friends_request_sent">Solicitud enviada.</string>
+    <string name="friends_became_friends">Ya te había enviado una solicitud: ahora sois amigos.</string>
+    <string name="friends_removed">Amigo eliminado.</string>
+    <string name="friends_error_invalid_id">Escribe un Player ID, como ALU-7KQ3MX.</string>
+    <string name="friends_error_not_found">No hay ningún jugador con ese Player ID en este dispositivo.</string>
+    <string name="friends_error_self">Ese es tu propio Player ID.</string>
+    <string name="friends_error_already_friends">Ya sois amigos.</string>
+    <string name="friends_error_already_sent">Ya le has enviado una solicitud.</string>
+
+    <!-- Crear partida -->
+    <string name="create_room_heading">Crear partida</string>
+    <string name="create_room_body">Serás el anfitrión: decides cuándo empieza la partida.</string>
+    <string name="create_room_capacity">Capacidad máxima</string>
+    <string name="create_room_capacity_value">%1$d jugadores</string>
+    <string name="create_room_min_players">Hacen falta al menos %1$d jugadores para empezar.</string>
+    <string name="create_room_visibility">Visibilidad</string>
+    <string name="create_room_visibility_help">Las salas públicas aparecen al buscar partida; a las privadas solo se entra con el código o una invitación.</string>
+    <string name="create_room_submit">Crear sala</string>
+
+    <!-- Buscar partida -->
+    <string name="search_heading">Buscar partida</string>
+    <string name="search_status_searching">Buscando salas abiertas…</string>
+    <string name="search_status_stopped">Búsqueda detenida.</string>
+    <string name="search_cancel">Cancelar búsqueda</string>
+    <string name="search_again">Buscar de nuevo</string>
+    <string name="search_by_code">Unirse con código</string>
+    <string name="search_code_hint">Código de la sala</string>
+    <string name="search_join">Unirse</string>
+    <string name="search_results">Invitaciones y salas</string>
+    <string name="search_empty">No hay salas abiertas ahora mismo. Crea una o espera a que alguien la cree.</string>
+    <string name="search_room_title">Sala de %1$s</string>
+    <string name="search_invite_title">%1$s te invita</string>
+    <string name="search_invite_tag">Invitación</string>
+    <string name="search_room_detail">Código %1$s · %2$d/%3$d jugadores</string>
+
+    <!-- Sala -->
+    <string name="room_heading">Sala de espera</string>
+    <string name="room_code_label">Código</string>
+    <string name="room_code_copied">Código copiado</string>
+    <string name="room_host">Anfitrión: %1$s</string>
+    <string name="room_visibility_public">Pública</string>
+    <string name="room_visibility_private">Privada</string>
+    <string name="room_player_count">%1$d/%2$d jugadores</string>
+    <plurals name="room_status_missing">
+        <item quantity="one">Falta %1$d jugador para poder empezar</item>
+        <item quantity="other">Faltan %1$d jugadores para poder empezar</item>
+    </plurals>
+    <string name="room_status_ready_host">¡Listos! Puedes iniciar la partida.</string>
+    <string name="room_status_ready_guest">Listos para empezar.</string>
+    <string name="room_players">Jugadores</string>
+    <string name="room_tag_host">Anfitrión</string>
+    <string name="room_tag_you">Tú</string>
+    <string name="room_start">Iniciar partida</string>
+    <string name="room_waiting_host">Esperando a que el anfitrión inicie la partida…</string>
+    <string name="room_invite">Invitar amigos</string>
+    <string name="room_leave">Abandonar sala</string>
+    <string name="room_leave_title">¿Abandonar la sala?</string>
+    <string name="room_leave_message">Saldrás de la sala. Podrás volver a entrar si sigue abierta.</string>
+    <string name="room_leave_message_host">Eres el anfitrión: el jugador que lleva más tiempo en la sala pasará a serlo.</string>
+    <string name="room_closed_message">La sala se ha cerrado.</string>
+    <string name="room_start_pending">Todo listo. La partida en el castillo llega en la Fase 5.</string>
+    <string name="room_error_not_found">No existe ninguna sala con ese código.</string>
+    <string name="room_error_closed">Esa sala ya está cerrada.</string>
+    <string name="room_error_started">La partida de esa sala ya ha empezado.</string>
+    <string name="room_error_full">La sala está llena.</string>
+    <string name="room_error_in_another">Ya estás en otra sala. Abandónala antes de entrar en una nueva.</string>
+    <string name="room_error_not_host">Solo el anfitrión puede iniciar la partida.</string>
+    <string name="room_error_not_enough">Aún no hay suficientes jugadores para empezar.</string>
+    <string name="room_error_not_friend">Solo puedes invitar a tus amigos.</string>
+    <string name="room_error_already_invited">Ya le has invitado a esta sala.</string>
+    <string name="room_error_already_in_room">Ese amigo ya está en la sala.</string>
+
+    <!-- Invitar -->
+    <string name="invite_title">Invitar amigos</string>
+    <string name="invite_action">Invitar</string>
+    <string name="invite_done">Invitado</string>
+    <string name="invite_sent">Invitación enviada a %1$s.</string>
+    <string name="invite_empty">Aún no tienes amigos a los que invitar.</string>
+</resources>

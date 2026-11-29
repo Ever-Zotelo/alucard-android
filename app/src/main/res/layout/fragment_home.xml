@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Menú principal. Los botones van a la izquierda, sobre la torre oscurecida,
+    para dejar a la vista la luna y el valle. El avatar va arriba a la derecha.
+    Provisional: reutiliza la ilustración del inicio de sesión hasta tener la escena propia.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/night_900"
+    tools:context=".home.HomeFragment">
+
+    <include layout="@layout/include_art_background" />
+
+    <!-- Oscurece la parte izquierda para que el menú se lea bien. -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/scrim_left"
+        android:importantForAccessibility="no" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/home_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/space_l">
+
+        <!-- Jugador: nombre y avatar, que abre el perfil -->
+        <TextView
+            android:id="@+id/player_name_text"
+            style="@style/Widget.Alucard.TextView.OverArt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/space_s"
+            android:importantForAccessibility="no"
+            android:textAppearance="@style/TextAppearance.Alucard.Title"
+            app:layout_constraintBottom_toBottomOf="@id/avatar_button"
+            app:layout_constraintEnd_toStartOf="@id/avatar_button"
+            app:layout_constraintTop_toTopOf="@id/avatar_button"
+            tools:text="Van Helsing" />
+
+        <FrameLayout
+            android:id="@+id/avatar_button"
+            android:layout_width="@dimen/avatar_size"
+            android:layout_height="@dimen/avatar_size"
+            android:background="@drawable/bg_avatar_frame"
+            android:clickable="true"
+            android:contentDescription="@string/cd_open_profile"
+            android:focusable="true"
+            android:foreground="@drawable/fg_pressed_square"
+            android:padding="@dimen/space_xs"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/avatar_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_avatar_placeholder" />
+        </FrameLayout>
+
+        <!-- Título y botones -->
+        <LinearLayout
+            android:id="@+id/menu_column"
+            android:layout_width="@dimen/menu_column_width"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_l"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/home_title"
+                style="@style/Widget.Alucard.GameTitle"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/home_title_height"
+                android:accessibilityHeading="true"
+                android:text="@string/app_name" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/play_button"
+                style="@style/Widget.Alucard.Button.Stone.Large"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:text="@string/home_play" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/options_button"
+                style="@style/Widget.Alucard.Button.Stone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:text="@string/home_options" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/sign_out_button"
+                style="@style/Widget.Alucard.Button.Stone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_s"
+                android:text="@string/home_sign_out" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

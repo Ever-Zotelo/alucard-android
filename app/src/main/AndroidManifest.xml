@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Vibración al pulsar botones (se puede desactivar en Opciones). -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!--
+        appCategory="game": en Android 16 y 17 los juegos quedan exentos de que el sistema
+        ignore la orientación fija en tablets y pantallas grandes, así que ALUCARD
+        se mantiene en horizontal en todos los dispositivos.
+        localeConfig: idiomas que se ofrecen en los ajustes del sistema (Android 13+).
+    -->
+    <application
+        android:name=".AlucardApp"
+        android:allowBackup="true"
+        android:appCategory="game"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher_alucard"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_alucard"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Alucard"
+        tools:targetApi="33">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="sensorLandscape"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Guarda el idioma elegido en la app en Android 12 y anteriores. -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+
+</manifest>

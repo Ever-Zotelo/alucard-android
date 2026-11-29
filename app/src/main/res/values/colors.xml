@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Paleta de ALUCARD, extraída de la imagen de referencia (bg_login).
+    Usa siempre estos nombres en los layouts; no escribas colores sueltos.
+-->
+<resources>
+    <!-- Noche: fondos y paneles -->
+    <color name="night_900">#06040A</color>
+    <color name="night_800">#0F0D1C</color>
+    <color name="plum_700">#281226</color>
+
+    <!-- Sangre: botones y superficies de acento -->
+    <color name="blood_800">#400C20</color>
+    <color name="wine_600">#511F32</color>
+    <color name="rose_500">#9C4B62</color>
+
+    <!-- Acentos -->
+    <color name="crimson_500">#EB3334</color>
+    <color name="ember_400">#F76850</color>
+    <color name="ember_200">#FFB38A</color>
+
+    <!-- Texto -->
+    <color name="bone_100">#EDE3D9</color>
+    <color name="ash_300">#B0A2AC</color>
+    <color name="error_300">#FF9C85</color>
+
+    <!-- Transparencias -->
+    <color name="panel_scrim">#D90F0D1C</color>
+    <color name="field_fill">#B306040A</color>
+    <color name="screen_scrim">#9906040A</color>
+    <color name="scrim_strong">#E606040A</color>
+    <color name="fog">#308C8399</color>
+    <color name="title_shadow">#E6000000</color>
+</resources>

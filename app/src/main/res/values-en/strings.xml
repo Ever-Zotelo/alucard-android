@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English texts. Keep the same names as values/strings.xml. -->
+<resources>
+    <!-- Loading screen -->
+    <string name="splash_tagline">Hunters and vampires</string>
+    <string name="splash_loading">Awakening the castle…</string>
+
+    <!-- Sign in -->
+    <string name="login_tagline">The blood moon has risen. Who is the vampire?</string>
+    <string name="login_heading">Sign in</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_forgot_password">Forgot your password?</string>
+    <string name="login_sign_in">Enter</string>
+    <string name="login_signing_in">Entering…</string>
+    <string name="login_no_account">No account yet?</string>
+    <string name="login_create_account">Create account</string>
+
+    <!-- Register -->
+    <string name="register_heading">Create account</string>
+    <string name="register_tagline">Join the hunt… or the bloodline.</string>
+    <string name="register_name_hint">Player name</string>
+    <string name="register_name_helper">Other players will see it.</string>
+    <string name="register_password_helper">At least 8 characters.</string>
+    <string name="register_confirm_hint">Repeat password</string>
+    <string name="register_submit">Create account</string>
+    <string name="register_submitting">Creating account…</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_go_to_login">Sign in</string>
+
+    <!-- Recovery code -->
+    <string name="recovery_title">Your recovery code</string>
+    <string name="recovery_body">Accounts are stored only on this device, so we can\'t email you if you forget your password. This code lets you change it. Write it down and keep it somewhere safe: it won\'t be shown again.</string>
+    <string name="recovery_checkbox">I have saved my recovery code</string>
+    <string name="recovery_continue">Continue</string>
+    <string name="recovery_clip_label">ALUCARD recovery code</string>
+    <string name="recovery_copied">Code copied</string>
+
+    <!-- Password reset -->
+    <string name="reset_heading">Reset password</string>
+    <string name="reset_tagline">Even hunters forget things.</string>
+    <string name="reset_body">Enter your email and the recovery code you were shown when you created your account.</string>
+    <string name="reset_code_hint">Recovery code</string>
+    <string name="reset_new_password_hint">New password</string>
+    <string name="reset_submit">Change password</string>
+    <string name="reset_submitting">Changing…</string>
+    <string name="reset_done_title">Password changed</string>
+    <string name="reset_done_body">You can now sign in with your new password. Your recovery code stays the same.</string>
+    <string name="reset_back_to_login">Back to sign in</string>
+
+    <!-- Terms of service -->
+    <string name="terms_title">Terms of Service and Use</string>
+    <string name="terms_intro">To play ALUCARD you need to read and accept these terms.</string>
+    <string name="terms_checkbox">I have read and accept the Terms of Service and Use</string>
+    <string name="terms_accept">Accept</string>
+    <string name="terms_decline">Decline</string>
+    <!-- PLACEHOLDER TEXT: review it before publishing. If you change it, increase Terms.CURRENT_VERSION. -->
+    <string name="terms_body">1. What ALUCARD is\nALUCARD is a dark fantasy social deduction game. You need an account created in this app to play.\n\n2. Your account\nYou are responsible for keeping your password and recovery code secret. Do not share your account with other people. Your player name and Player ID will be visible to other players.\n\n3. Code of conduct\nDo not use offensive or discriminatory names, or names that impersonate other people. Treat other players with respect. Do not try to cheat, rig matches or tamper with the game.\n\n4. Your data\nYour account (email, player name, Player ID, character and statistics) is stored on this device. Your password and recovery code are stored encrypted and nobody can read them. We do not sell or share your data.\n\n5. Changes to the game and to these terms\nThe game may change or be discontinued. If these terms change, we will ask you to accept them again.\n\n6. Acceptance\nBy ticking the box and tapping “Accept” you confirm that you have read and accept these terms. If you do not accept them, you will not be able to play.</string>
+
+    <!-- Main menu -->
+    <string name="home_play">Play</string>
+    <string name="home_options">Options</string>
+    <string name="home_sign_out">Sign out</string>
+    <string name="home_sign_out_title">Sign out?</string>
+    <string name="home_sign_out_message">You will need to enter your email and password again.</string>
+    <string name="home_sign_out_confirm">Sign out</string>
+
+    <!-- Profile -->
+    <string name="profile_player_id">Player ID</string>
+    <string name="profile_player_id_copied">Player ID copied</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_games_played">Games played</string>
+    <string name="profile_games_won">Games won</string>
+    <string name="profile_win_rate">Win rate</string>
+    <string name="profile_win_rate_value">%1$d%%</string>
+    <string name="profile_no_games">—</string>
+    <string name="profile_character">Character:</string>
+    <string name="profile_no_character">Not chosen yet: pick one in Play → Character</string>
+
+    <!-- Options -->
+    <string name="settings_heading">Options</string>
+    <string name="settings_section_sound">Sound</string>
+    <string name="settings_master_volume">Master volume</string>
+    <string name="settings_music">Background music</string>
+    <string name="settings_effects_volume">Sound effects</string>
+    <string name="settings_percent">%1$d%%</string>
+    <string name="settings_section_vibration">Vibration</string>
+    <string name="settings_vibration">Vibrate on tap</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_section_controls">Controls</string>
+    <string name="settings_controls_right">Right-handed</string>
+    <string name="settings_controls_left">Left-handed</string>
+    <string name="settings_controls_right_preview">Joystick on the left · actions on the right</string>
+    <string name="settings_controls_left_preview">Actions on the left · joystick on the right</string>
+    <string name="settings_restore">Restore settings</string>
+    <string name="settings_restore_title">Restore settings?</string>
+    <string name="settings_restore_message">Volume, music, vibration, language and controls will go back to their default values.</string>
+    <string name="settings_restore_confirm">Restore</string>
+    <string name="settings_restored">Settings restored</string>
+
+    <!-- Common -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_copy">Copy</string>
+
+    <!-- Form errors -->
+    <string name="error_email_empty">Enter your email.</string>
+    <string name="error_email_invalid">That email does not look valid.</string>
+    <string name="error_password_empty">Enter your password.</string>
+    <string name="error_password_too_short">Your password needs at least %1$d characters.</string>
+    <string name="error_password_too_long">Your password cannot be longer than %1$d characters.</string>
+    <string name="error_confirm_empty">Repeat your password.</string>
+    <string name="error_confirm_mismatch">The passwords do not match.</string>
+    <string name="error_code_empty">Enter your recovery code.</string>
+    <string name="error_code_invalid">The code has 12 letters and numbers, like KQ7M-3XTP-H9WD.</string>
+    <string name="error_name_empty">Choose a player name.</string>
+    <string name="error_name_too_short">Your name needs at least %1$d characters.</string>
+    <string name="error_name_too_long">Your name cannot be longer than %1$d characters.</string>
+    <string name="error_name_invalid_chars">Use only letters, numbers, spaces, hyphens or underscores.</string>
+
+    <!-- Account errors -->
+    <string name="error_auth_invalid_credentials">Wrong email or password.</string>
+    <string name="error_auth_invalid_recovery">The email or recovery code is not correct.</string>
+    <string name="error_auth_email_in_use">An account with that email already exists on this device.</string>
+    <string name="error_auth_too_many_attempts">Too many failed attempts. Wait %1$d seconds and try again.</string>
+    <string name="error_terms_not_accepted">To play you need to accept the Terms of Service and Use.</string>
+    <string name="error_unknown">Something went wrong. Try again.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_loading">Loading</string>
+    <string name="cd_open_profile">Open profile</string>
+    <string name="cd_avatar">Player avatar</string>
+    <!-- ===== Phase 4 ===== -->
+    <string name="action_close">Close</string>
+
+    <!-- Game menu -->
+    <string name="game_menu_title">Play</string>
+    <string name="game_menu_resume_room">Back to my room</string>
+    <string name="game_menu_search">Find a game</string>
+    <string name="game_menu_create">Create a game</string>
+    <string name="game_menu_friends">Add friends</string>
+    <string name="game_menu_characters">Character</string>
+    <plurals name="game_menu_invites">
+        <item quantity="one">You have %1$d game invitation</item>
+        <item quantity="other">You have %1$d game invitations</item>
+    </plurals>
+
+    <!-- Characters -->
+    <string name="characters_heading">Choose your character</string>
+    <string name="characters_role_note">Looks do not decide your role: anyone can be the vampire.</string>
+    <string name="characters_badge_selected">✓ Chosen</string>
+    <string name="characters_badge_locked">Locked</string>
+    <string name="characters_state_selected">chosen</string>
+    <string name="characters_state_available">available</string>
+    <string name="characters_state_locked">locked</string>
+    <string name="characters_selected_message">You chose %1$s.</string>
+    <string name="cd_character_card">%1$s, %2$s, %3$s</string>
+    <string name="character_type_vampire">Vampire style</string>
+    <string name="character_type_hunter">Hunter style</string>
+    <string name="character_type_human">Human style</string>
+    <string name="character_vampire_aristocrat_name">Count Valerian</string>
+    <string name="character_vampire_aristocrat_desc">Red-eyed aristocrat in a high-collared cape. Smiles too much at dinner.</string>
+    <string name="character_vampire_gothic_name">Lady Morwen</string>
+    <string name="character_vampire_gothic_desc">Gothic vampire in lace and velvet. Nobody remembers seeing her arrive.</string>
+    <string name="character_vampire_warrior_name">Thorne the Pale</string>
+    <string name="character_vampire_warrior_desc">Dark-armoured warrior who has fought daylight for centuries.</string>
+    <string name="character_hunter_coat_name">Elias Crane</string>
+    <string name="character_hunter_coat_desc">Hunter in a long coat, crossbow on his back and silver stakes at hand.</string>
+    <string name="character_hunter_tactical_name">Sable Ward</string>
+    <string name="character_hunter_tactical_desc">Tactical hunter with a hood and lenses that see in the dark.</string>
+    <string name="character_hunter_veteran_name">Old Grigor</string>
+    <string name="character_hunter_veteran_desc">Veteran of a thousand hunts. Every scar has a name.</string>
+    <string name="character_human_explorer_name">Tomás Ferro</string>
+    <string name="character_human_explorer_desc">An explorer who went looking for ruins and found something worse.</string>
+    <string name="character_human_investigator_name">Dr. Iris Vale</string>
+    <string name="character_human_investigator_desc">Investigator of the supernatural. Writes everything down, just in case.</string>
+
+    <!-- Friends -->
+    <string name="friends_heading">Friends</string>
+    <string name="friends_your_id">Your Player ID</string>
+    <string name="friends_add_heading">Add a friend</string>
+    <string name="friends_player_id_hint">Your friend\'s Player ID</string>
+    <string name="friends_send_request">Send request</string>
+    <string name="friends_tab_friends">Friends (%1$d)</string>
+    <string name="friends_tab_incoming">Received (%1$d)</string>
+    <string name="friends_tab_outgoing">Sent (%1$d)</string>
+    <string name="friends_empty_friends">No friends yet. Ask for their Player ID and send them a request.</string>
+    <string name="friends_empty_incoming">You have no pending requests.</string>
+    <string name="friends_empty_outgoing">You have not sent any requests.</string>
+    <string name="friends_last_seen">Last seen: %1$s</string>
+    <string name="friends_never_seen">Has not signed in yet</string>
+    <string name="friends_incoming_status">Wants to be your friend</string>
+    <string name="friends_outgoing_status">Waiting for an answer</string>
+    <string name="friends_accept">Accept</string>
+    <string name="friends_decline">Decline</string>
+    <string name="friends_cancel_request">Cancel</string>
+    <string name="friends_remove">Remove</string>
+    <string name="friends_remove_title">Remove %1$s?</string>
+    <string name="friends_remove_message">You will no longer be friends. You can send each other requests again.</string>
+    <string name="friends_request_sent">Request sent.</string>
+    <string name="friends_became_friends">They had already sent you a request: you are now friends.</string>
+    <string name="friends_removed">Friend removed.</string>
+    <string name="friends_error_invalid_id">Enter a Player ID, like ALU-7KQ3MX.</string>
+    <string name="friends_error_not_found">There is no player with that Player ID on this device.</string>
+    <string name="friends_error_self">That is your own Player ID.</string>
+    <string name="friends_error_already_friends">You are already friends.</string>
+    <string name="friends_error_already_sent">You have already sent them a request.</string>
+
+    <!-- Create a game -->
+    <string name="create_room_heading">Create a game</string>
+    <string name="create_room_body">You will be the host: you decide when the game starts.</string>
+    <string name="create_room_capacity">Maximum players</string>
+    <string name="create_room_capacity_value">%1$d players</string>
+    <string name="create_room_min_players">At least %1$d players are needed to start.</string>
+    <string name="create_room_visibility">Visibility</string>
+    <string name="create_room_visibility_help">Public rooms show up when searching; private rooms can only be joined with the code or an invitation.</string>
+    <string name="create_room_submit">Create room</string>
+
+    <!-- Find a game -->
+    <string name="search_heading">Find a game</string>
+    <string name="search_status_searching">Looking for open rooms…</string>
+    <string name="search_status_stopped">Search stopped.</string>
+    <string name="search_cancel">Cancel search</string>
+    <string name="search_again">Search again</string>
+    <string name="search_by_code">Join with a code</string>
+    <string name="search_code_hint">Room code</string>
+    <string name="search_join">Join</string>
+    <string name="search_results">Invitations and rooms</string>
+    <string name="search_empty">There are no open rooms right now. Create one or wait for someone else to.</string>
+    <string name="search_room_title">%1$s\'s room</string>
+    <string name="search_invite_title">%1$s invites you</string>
+    <string name="search_invite_tag">Invitation</string>
+    <string name="search_room_detail">Code %1$s · %2$d/%3$d players</string>
+
+    <!-- Room -->
+    <string name="room_heading">Waiting room</string>
+    <string name="room_code_label">Code</string>
+    <string name="room_code_copied">Code copied</string>
+    <string name="room_host">Host: %1$s</string>
+    <string name="room_visibility_public">Public</string>
+    <string name="room_visibility_private">Private</string>
+    <string name="room_player_count">%1$d/%2$d players</string>
+    <plurals name="room_status_missing">
+        <item quantity="one">%1$d more player needed to start</item>
+        <item quantity="other">%1$d more players needed to start</item>
+    </plurals>
+    <string name="room_status_ready_host">Ready! You can start the game.</string>
+    <string name="room_status_ready_guest">Ready to start.</string>
+    <string name="room_players">Players</string>
+    <string name="room_tag_host">Host</string>
+    <string name="room_tag_you">You</string>
+    <string name="room_start">Start game</string>
+    <string name="room_waiting_host">Waiting for the host to start the game…</string>
+    <string name="room_invite">Invite friends</string>
+    <string name="room_leave">Leave room</string>
+    <string name="room_leave_title">Leave the room?</string>
+    <string name="room_leave_message">You will leave the room. You can rejoin while it is still open.</string>
+    <string name="room_leave_message_host">You are the host: the player who has been in the room longest will become host.</string>
+    <string name="room_closed_message">The room has been closed.</string>
+    <string name="room_start_pending">All set. The castle game arrives in Phase 5.</string>
+    <string name="room_error_not_found">There is no room with that code.</string>
+    <string name="room_error_closed">That room is already closed.</string>
+    <string name="room_error_started">That room\'s game has already started.</string>
+    <string name="room_error_full">The room is full.</string>
+    <string name="room_error_in_another">You are already in another room. Leave it before joining a new one.</string>
+    <string name="room_error_not_host">Only the host can start the game.</string>
+    <string name="room_error_not_enough">There are not enough players to start yet.</string>
+    <string name="room_error_not_friend">You can only invite your friends.</string>
+    <string name="room_error_already_invited">You have already invited them to this room.</string>
+    <string name="room_error_already_in_room">That friend is already in the room.</string>
+
+    <!-- Invite -->
+    <string name="invite_title">Invite friends</string>
+    <string name="invite_action">Invite</string>
+    <string name="invite_done">Invited</string>
+    <string name="invite_sent">Invitation sent to %1$s.</string>
+    <string name="invite_empty">You have no friends to invite yet.</string>
+</resources>

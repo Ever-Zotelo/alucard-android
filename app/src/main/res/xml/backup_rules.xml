@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copia de seguridad automática (Android 6 a 11). Por ahora se copia todo lo local.
+    En la Fase 3 revisaremos qué excluir cuando Firebase guarde la sesión.
+-->
+<full-backup-content />

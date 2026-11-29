@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Avatar provisional: figura encapuchada en pixel art (diseño original de ALUCARD).
+    En la Fase 4 se sustituye por el retrato del personaje elegido.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    <path
+        android:fillColor="#FF06040A"
+        android:pathData="M6,1h4v1h-4zM5,2h1v1h-1zM10,2h1v1h-1zM4,3h1v1h-1zM11,3h1v1h-1zM3,4h1v1h-1zM12,4h1v1h-1zM3,5h1v1h-1zM6,5h4v1h-4zM12,5h1v1h-1zM3,6h1v1h-1zM5,6h6v1h-6zM12,6h1v1h-1zM3,7h1v1h-1zM5,7h1v1h-1zM8,7h1v1h-1zM11,7h2v1h-2zM3,8h1v1h-1zM5,8h6v1h-6zM12,8h1v1h-1zM4,9h1v1h-1zM6,9h4v1h-4zM11,9h1v1h-1zM3,10h2v1h-2zM7,10h2v1h-2zM11,10h2v1h-2zM2,11h1v1h-1zM13,11h1v1h-1zM1,12h1v1h-1zM14,12h1v1h-1zM1,13h1v1h-1zM14,13h1v1h-1zM0,14h1v1h-1zM15,14h1v1h-1zM0,15h1v1h-1zM15,15h1v1h-1z" />
+    <path
+        android:fillColor="#FF511F32"
+        android:pathData="M6,2h4v1h-4zM5,3h1v1h-1zM7,3h4v1h-4zM4,4h1v1h-1zM6,4h6v1h-6zM4,5h2v1h-2zM10,5h2v1h-2zM4,6h1v1h-1zM11,6h1v1h-1zM4,7h1v1h-1zM4,8h1v1h-1zM11,8h1v1h-1zM5,9h1v1h-1zM10,9h1v1h-1zM5,10h2v1h-2zM9,10h2v1h-2zM3,11h2v1h-2zM6,11h7v1h-7zM2,12h2v1h-2zM5,12h9v1h-9zM2,13h1v1h-1zM4,13h4v1h-4zM9,13h5v1h-5zM1,14h2v1h-2zM4,14h4v1h-4zM9,14h6v1h-6zM1,15h14v1h-14z" />
+    <path
+        android:fillColor="#FF9C4B62"
+        android:pathData="M6,3h1v1h-1zM5,4h1v1h-1zM5,11h1v1h-1zM4,12h1v1h-1zM3,13h1v1h-1zM3,14h1v1h-1z" />
+    <path
+        android:fillColor="#FFF76850"
+        android:pathData="M6,7h2v1h-2zM9,7h2v1h-2z" />
+    <path
+        android:fillColor="#FFEB3334"
+        android:pathData="M8,13h1v1h-1zM8,14h1v1h-1z" />
+</vector>

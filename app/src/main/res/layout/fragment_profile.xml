@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Perfil del jugador: panel central con avatar, Player ID y estadísticas. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/night_900"
+    tools:context=".profile.ProfileFragment">
+
+    <include layout="@layout/include_art_background" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/screen_scrim"
+        android:importantForAccessibility="no" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/profile_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/space_l">
+
+        <ScrollView
+            android:id="@+id/profile_panel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_panel"
+            android:fillViewport="true"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="@dimen/wide_panel_max_width">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/panel_padding">
+
+                <!-- Cabecera: avatar y datos de identidad -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:layout_width="@dimen/avatar_large_size"
+                        android:layout_height="@dimen/avatar_large_size"
+                        android:background="@drawable/bg_avatar_frame"
+                        android:padding="@dimen/space_s">
+
+                        <ImageView
+                            android:id="@+id/avatar_image"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:contentDescription="@string/cd_avatar"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/ic_avatar_placeholder" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_m"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/player_name_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:accessibilityHeading="true"
+                            android:textAppearance="@style/TextAppearance.Alucard.Headline"
+                            tools:text="Van Helsing" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/profile_player_id"
+                                android:textAppearance="@style/TextAppearance.Alucard.Caption"
+                                android:textColor="@color/ash_300" />
+
+                            <TextView
+                                android:id="@+id/player_id_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/space_s"
+                                android:letterSpacing="0.08"
+                                android:textAppearance="@style/TextAppearance.Alucard.Title"
+                                android:textColor="@color/ember_200"
+                                android:textIsSelectable="true"
+                                tools:text="ALU-7KQ3MX" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/copy_player_id_button"
+                                style="@style/Widget.Alucard.Button.Link"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/action_copy" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/member_since_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+                            android:textColor="@color/ash_300"
+                            tools:text="Miembro desde el 30 de octubre de 2026" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Estadísticas -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        style="@style/Widget.Alucard.StatBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:id="@+id/games_played_value"
+                            style="@style/Widget.Alucard.StatValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="12" />
+
+                        <TextView
+                            style="@style/Widget.Alucard.StatLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_games_played" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Widget.Alucard.StatBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_s"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:id="@+id/games_won_value"
+                            style="@style/Widget.Alucard.StatValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="7" />
+
+                        <TextView
+                            style="@style/Widget.Alucard.StatLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_games_won" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        style="@style/Widget.Alucard.StatBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_s"
+                        android:layout_weight="1">
+
+                        <TextView
+                            android:id="@+id/win_rate_value"
+                            style="@style/Widget.Alucard.StatValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            tools:text="58 %" />
+
+                        <TextView
+                            style="@style/Widget.Alucard.StatLabel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/profile_win_rate" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Personaje -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/profile_character"
+                        android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+                        android:textColor="@color/ash_300" />
+
+                    <TextView
+                        android:id="@+id/character_value"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_s"
+                        android:layout_weight="1"
+                        android:textAppearance="@style/TextAppearance.Alucard.BodySmall"
+                        tools:text="@string/profile_no_character" />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/back_button"
+                    style="@style/Widget.Alucard.Button.Stone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:layout_marginTop="@dimen/space_m"
+                    android:minWidth="@dimen/dialog_button_min_width"
+                    android:text="@string/action_back" />
+            </LinearLayout>
+        </ScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

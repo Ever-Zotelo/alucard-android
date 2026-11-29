@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Tema de ALUCARD: siempre oscuro, con la paleta de colors.xml y la tipografía
+    de styles.xml aplicada a todos los componentes de Material.
+-->
+<resources>
+
+    <style name="Base.Theme.Alucard" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Colores de Material 3 -->
+        <item name="colorPrimary">@color/crimson_500</item>
+        <item name="colorOnPrimary">@color/night_900</item>
+        <item name="colorPrimaryContainer">@color/blood_800</item>
+        <item name="colorOnPrimaryContainer">@color/bone_100</item>
+        <item name="colorPrimaryInverse">@color/ember_400</item>
+        <item name="colorSecondary">@color/ember_400</item>
+        <item name="colorOnSecondary">@color/night_900</item>
+        <item name="colorSecondaryContainer">@color/wine_600</item>
+        <item name="colorOnSecondaryContainer">@color/bone_100</item>
+        <item name="colorTertiary">@color/ember_200</item>
+        <item name="colorOnTertiary">@color/night_900</item>
+        <item name="colorError">@color/error_300</item>
+        <item name="colorOnError">@color/night_900</item>
+
+        <item name="android:colorBackground">@color/night_900</item>
+        <item name="colorOnBackground">@color/bone_100</item>
+        <item name="colorSurface">@color/night_800</item>
+        <item name="colorOnSurface">@color/bone_100</item>
+        <item name="colorSurfaceVariant">@color/plum_700</item>
+        <item name="colorOnSurfaceVariant">@color/ash_300</item>
+        <item name="colorSurfaceInverse">@color/plum_700</item>
+        <item name="colorOnSurfaceInverse">@color/bone_100</item>
+        <item name="colorSurfaceDim">@color/night_900</item>
+        <item name="colorSurfaceBright">@color/plum_700</item>
+        <item name="colorSurfaceContainerLowest">@color/night_900</item>
+        <item name="colorSurfaceContainerLow">@color/night_800</item>
+        <item name="colorSurfaceContainer">@color/night_800</item>
+        <item name="colorSurfaceContainerHigh">@color/plum_700</item>
+        <item name="colorSurfaceContainerHighest">@color/plum_700</item>
+        <item name="colorOutline">@color/rose_500</item>
+        <item name="colorOutlineVariant">@color/wine_600</item>
+
+        <item name="android:textColorPrimary">@color/bone_100</item>
+        <item name="android:textColorSecondary">@color/ash_300</item>
+        <item name="android:windowBackground">@color/night_900</item>
+
+        <!-- Escala tipográfica de Material 3 con las fuentes de ALUCARD -->
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.Alucard.Display</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.Alucard.Display</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Alucard.Display</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Alucard.Headline</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Alucard.Headline</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Alucard.Headline</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Alucard.Title</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Alucard.Title</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Alucard.Label</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Alucard.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Alucard.BodySmall</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Alucard.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Alucard.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Alucard.LabelSmall</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Alucard.Caption</item>
+
+        <!-- Estilos por defecto de los componentes -->
+        <item name="android:textViewStyle">@style/Widget.Alucard.TextView</item>
+        <item name="textInputStyle">@style/Widget.Alucard.TextInputLayout</item>
+        <item name="linearProgressIndicatorStyle">@style/Widget.Alucard.LinearProgress</item>
+        <item name="circularProgressIndicatorStyle">@style/Widget.Alucard.CircularProgress</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Alucard.AlertDialog</item>
+
+        <!-- Avisos inferiores (Snackbar) con la paleta del juego -->
+        <item name="snackbarStyle">@style/Widget.Alucard.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.Alucard.Snackbar.Text</item>
+    </style>
+
+    <style name="Theme.Alucard" parent="Base.Theme.Alucard" />
+
+</resources>

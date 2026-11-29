@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Amigo en el diálogo de invitación. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_xs"
+    android:background="@drawable/bg_text_well"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/space_s">
+
+    <ImageView
+        android:id="@+id/avatar_image"
+        android:layout_width="@dimen/list_avatar_size"
+        android:layout_height="@dimen/list_avatar_size"
+        android:background="@drawable/bg_portrait_well"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:padding="2dp"
+        tools:src="@drawable/portrait_human_explorer" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_s"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/name_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Alucard.Title"
+            tools:text="Mina" />
+
+        <TextView
+            android:id="@+id/player_id_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Alucard.Caption"
+            android:textColor="@color/ember_200"
+            tools:text="ALU-7KQ3MX" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/invite_button"
+        style="@style/Widget.Alucard.Button.Link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="@string/invite_action" />
+
+</LinearLayout>

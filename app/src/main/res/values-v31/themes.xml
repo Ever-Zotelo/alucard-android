@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: pantalla de arranque del sistema con el fondo nocturno de ALUCARD. -->
+<resources>
+    <style name="Theme.Alucard" parent="Base.Theme.Alucard">
+        <item name="android:windowSplashScreenBackground">@color/night_900</item>
+    </style>
+</resources>

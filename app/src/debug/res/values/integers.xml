@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Solo en compilaciones de depuración: permite empezar con 2 jugadores para
+        poder probar las salas con pocas cuentas. La versión release exige 4.
+    -->
+    <integer name="room_min_players">2</integer>
+</resources>
